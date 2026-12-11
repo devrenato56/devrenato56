@@ -1,72 +1,83 @@
 <div align="center">
 
-# Hi there, I'm Renato Gutierrez 👋
+# Hola, soy Renato Gutiérrez 👋
 
-**Systems Engineering Student at UNI | Top 5% of my class | Tech Leader**
+**Estudiante de Ingeniería de Sistemas en la UNI · Desarrollador full-stack · IA aplicada**
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=440&lines=Systems+Engineer+Student;Tech+%26+Innovation+Enthusiast;Building+tools+that+solve+real+problems" alt="Typing SVG" />
-</a>
+Construyo plataformas web y móviles con Next.js, FastAPI y Flutter, y les sumo IA (RAG, LLMs) cuando aporta valor real.
 
----
-
-🎓 Systems Engineering student at the National University of Engineering (UNI)
-<br/>
-💻 Passionate about technology and programming, always looking to grow and reach new goals
-
-**A bit about me:**
-
-<div align="left">
-
-- 🚀 Campus Director of **Hult Prize at UNI** — the world's largest entrepreneurship competition, hosted at UNI
-- 📚 Member of the Academic Excellence area at **LEAD UNI**, where we built **UniVia**, UNI's largest self-directed learning platform
-- 🔬 Member of the R&D and Innovation area at **CCAT**, where my team developed the website for UNI's Executive Specialization Center
-- 🛠️ Former IT Director at **Tinkuy Labs**, building the event's website
-- 📈 Project Manager for the **Supplymentum UNI** landing page
-- 🏆 Winner of the **Tech Hackathon** at FIIS - UNI (2025)
-
-</div>
-
-📫 Feel free to reach out for tech initiatives that can make a real impact!
-
----
-
-## Tech Stack
-
-<img src="https://go-skill-icons.vercel.app/api/icons?i=cpp,java,python,ts,js,css,nodejs,nestjs,fastapi,spring,vercel,render,react,nextjs,astro,pnpm,py,postgres,supabase,figma,git,github,postman,langchain&theme=dark&perline=13" />
-
----
-
-## Statistics
-
-<img src="https://github-readme-stats.shion.dev/api?username=devrenato56&hide_border=true&include_all_commits=true&count_private=false&border_radius=10&title_color=2DD4BF&icon_color=2DD4BF&text_color=C9D1D9&bg_color=00000000&hide_rank=false&rank_icon=percentile" width="48%" />
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=devrenato56&hide_border=true&include_all_commits=true&count_private=false&layout=compact&border_radius=10&title_color=2DD4BF&text_color=C9D1D9&bg_color=00000000&langs_count=8" width="48%" />
-
-<img src="https://streak-stats.demolab.com/?user=devrenato56&hide_border=true&border_radius=10&background=00000000&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B8B9E" width="68%" />
-
----
-
-## 🚀 Featured Projects
-
-<div align="left">
-
-- **[Hult Prize at UNI Landing Page](https://github.com/jeannrf/Hult-Prize-at-UNI)** — Hult Prize at UNI's official platform. Here, you can get all the info about the world's biggest entrepreneurship competition.
-- **[ERP-Master](https://github.com/devrenato56/erp-master)** — Learning platform about ERP systems. Here, you can capacitate with all the neccesary knowledge about ERP's.
-- **[UniVia](https://github.com/leaduni/univia-project)** — UNI's biggest self-learning platform.
-- **[CEE Página oficial](https://github.com/santiago2706/CEE)** — CEE's official platform for buying and inscription in their courses.
+<a href="https://www.linkedin.com/in/TU-USUARIO-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:rensto56700@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<img src="https://img.shields.io/badge/Lima,_Perú-1f3a6e?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Lima, Perú">
 
 </div>
 
 ---
 
-## Let's connect!
+## 🧑‍💻 Sobre mí
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/renatooo.gg/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/renato-gutierrez/)
+- 🎓 Décimo superior de Ingeniería de Sistemas en la **Universidad Nacional de Ingeniería (UNI)**, promedio 14.4 / 20.
+- 🛠️ Desarrollo proyectos académicos, formativos y para clientes reales: frontend, backend, bases de datos, autenticación, arquitecturas RAG e integración de APIs de LLMs.
+- 🤝 Participo en **IEEE CIS UNI**, **LEAD UNI**, **Hult Prize at UNI** y **CEIIS**.
+- 🌐 Inglés avanzado (TOEFL Plata – ICPNA).
 
----
+## 🧰 Stack
 
-[![](https://komarev.com/ghpvc/?username=devrenato56&label=Profile+Views&color=6366F1&style=flat)](https://visitcount.itsvg.in)
+<div align="center">
+
+| | |
+|---|---|
+| **Frontend** | ![Next.js](https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind,astro,flutter,dart) |
+| **Backend** | ![Backend](https://skillicons.dev/icons?i=py,fastapi,java,spring) |
+| **Datos** | ![Datos](https://skillicons.dev/icons?i=postgres,supabase,firebase,pandas,numpy,sklearn) |
+| **Herramientas** | ![Tools](https://skillicons.dev/icons?i=git,github,githubactions,vercel,figma) |
 
 </div>
 
+**IA:** Gemini API · Groq API · LangChain · RAG · embeddings · pgvector · fundamentos de LLMs
 
+## 🚀 Proyectos destacados
+
+| Proyecto | Qué hace | Stack |
+|---|---|---|
+| **ChatERP** <br><sub>Jun – Jul 2026</sub> | Asistente de capacitación en sistemas ERP con RAG: ingesta de PDF/DOCX/TXT/MD, búsqueda vectorial (pgvector + HNSW), auth JWT con RLS por usuario y módulo de evaluaciones generadas y calificadas con LLM. | Next.js · TypeScript · FastAPI · Supabase · pgvector · Groq · Gemini Vision |
+| **SmartPath** <br><sub>Mar 2026 – Actualidad · IEEE</sub> | Generador de rutas de aprendizaje personalizadas con IA a partir de cursos gratuitos. Motor de roadmaps, backend en capas y CI con GitHub Actions. | Python · FastAPI · PostgreSQL · React · TypeScript |
+| **UniVia** <br><sub>May 2026 – Actualidad · LEAD UNI</sub> | Plataforma centralizada de cursos de la UNI: recursos, evaluaciones y rutas de estudio. Lideré el módulo de evaluaciones con IA. | Next.js · FastAPI · Supabase · Gemini API · Tailwind |
+| **CEE** <br><sub>Abr 2026 – Actualidad · cliente real</sub> | Landing con inscripción de alumnos y CRM interno para gestionar leads e inscritos de un centro de formación. | Next.js · React · TypeScript · PostgreSQL |
+| **Cupo Cero** <br><sub>Feb 2026 · Hackathon *Build with Gemma*</sub> | App móvil hecha en equipo, apoyada en modelos Gemma. Desarrollé navegación, estado y consumo del backend. | Flutter · Dart · Python · Gemma · Firebase |
+| **SupplyMentum** <br><sub>Mar 2026</sub> | Landing corporativa con CMS headless para que usuarios no técnicos editen el contenido. | Astro · Tailwind · TypeScript |
+
+## 🏛️ Experiencia y liderazgo
+
+- **Área de Proyectos — IEEE CIS UNI** · Mar 2026 – Actualidad
+- **Excelencia Académica y Marketing — LEAD UNI** · Mar 2026 – Actualidad
+- **Equipo de IT — Centro de Especialización Ejecutiva (CEE)** · Abr 2026 – Actualidad
+- **Partnership Coordinator y Campus Director — Hult Prize at UNI** · Ene 2026 – Actualidad
+- **Director de Relaciones Públicas — CEIIS** · 2026 – Actualidad
+- **Co-Director de Comunicación y Contenido — UNICODE** · Ene – Jun 2026
+- **Relaciones Públicas — Congreso de Desarrollo Emprendedor de la UNI (CCAT – FIIS)** · 2025
+
+## 📜 Certificaciones
+
+- Desarrollo Front-End con React.js y Next.js — AEDITIP
+- Introducción a LLMs, Transformers y Reinforcement Learning — PIT UNI
+- Python for Data Analyst — Levo Learning
+- Programa de Futuros Empresarios — Centro Cultural Sama
+- TOEFL Plata — ICPNA
+
+## 📊 GitHub
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=TU-USUARIO-GITHUB&show_icons=true&hide_border=true&theme=default" alt="Estadísticas de GitHub">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU-USUARIO-GITHUB&layout=compact&hide_border=true&theme=default" alt="Lenguajes más usados">
+
+</div>
+
+---
+
+<div align="center">
+
+⭐ Si algo de lo que ves te interesa, escríbeme: **rensto56700@gmail.com**
+
+</div>
