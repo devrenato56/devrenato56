@@ -2,11 +2,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:1f3a6e,50:2563eb,100:06b6d4&text=Renato%20Guti%C3%A9rrez&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Full-stack%20%C2%B7%20IA%20aplicada%20%C2%B7%20Pagos&descAlignY=58&descSize=20&animation=fadeIn" alt="Renato Gutiérrez" width="100%">
 
-<a href="https://github.com/TU-USUARIO-GITHUB"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2563EB&center=true&vCenter=true&width=640&lines=Practicante+de+IT+en+Nagi+Payments+%F0%9F%92%B3;Estudiante+de+Ingenier%C3%ADa+de+Sistemas+%E2%80%94+UNI+%F0%9F%8E%93;Next.js+%C2%B7+Node.js+%C2%B7+FastAPI+%C2%B7+PostgreSQL;Apps+con+RAG+y+LLMs+que+s%C3%AD+se+usan+%F0%9F%A4%96" alt="Typing SVG"></a>
+<a href="https://github.com/devrenato56"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2563EB&center=true&vCenter=true&width=640&lines=Practicante+de+IT+en+Nagi+Payments+%F0%9F%92%B3;Estudiante+de+Ingenier%C3%ADa+de+Sistemas+%E2%80%94+UNI+%F0%9F%8E%93;Next.js+%C2%B7+Node.js+%C2%B7+FastAPI+%C2%B7+PostgreSQL;Apps+con+RAG+y+LLMs+que+s%C3%AD+se+usan+%F0%9F%A4%96" alt="Typing SVG"></a>
 
 <br>
 
-<a href="https://www.linkedin.com/in/TU-USUARIO-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/renato-gutierrez"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:rensto56700@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <img src="https://img.shields.io/badge/Lima,_Per%C3%BA-1f3a6e?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Lima, Perú">
 <img src="https://img.shields.io/badge/UNI-D%C3%A9cimo_superior-b91c1c?style=for-the-badge" alt="Décimo superior UNI">
